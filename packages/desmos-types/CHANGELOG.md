@@ -2,6 +2,14 @@
 
 Each version records the Desmos commit its internal types were generated from.
 
+## 1.13.64 (2026-12-02)
+
+Regenerated for Desmos v1.13-prerelease, commit `3bb84c3d67c55b154594e6af3d023f7b783b6fec`.
+
+### Members with a different type (1)
+
+- `PrivateMathtools.colorHelpers`
+
 ## 1.13.63 (2026-11-27)
 
 Regenerated for Desmos v1.13-prerelease, commit `f60f9d5e53dd67c74d95be4923474b5e1638f9c7`.
