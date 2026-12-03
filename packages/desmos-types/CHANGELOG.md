@@ -2,6 +2,44 @@
 
 Each version records the Desmos commit its internal types were generated from.
 
+## 1.13.64 (2026-12-03)
+
+Regenerated for Desmos v1.13-prerelease, commit `8a4939aa4c053edfd0533691fda2fc7657d14fa5`.
+
+### Members added (16)
+
+- `ExpressionModel.placeImageBehindGraph`
+- `Grapher3D.contextLives`
+- `MathFieldController.finishBlur`
+- `MathFieldController.resetCursorForBlur`
+- `BasicCalculatorController.focusLocation`
+- `BasicCalculatorController.focusExpression`
+- `BasicCalculatorController.focusFirstExpression`
+- `BasicCalculatorController.getColorMode`
+- `BasicCalculatorController.getConfiguredThemeColors`
+- `BasicCalculatorController.getEditExpression`
+- `BasicCalculatorController.getEditExpressionId`
+- `BasicCalculatorController.getKeypadBlocks`
+- `BasicCalculatorController.getThemeColors`
+- `BasicCalculatorController.isKeptLightByThemeColors`
+- `BasicCalculatorController.restoreState`
+- `BasicCalculatorController.setFocusLocation`
+
+### Members removed (2)
+
+- `MathFieldController.focusState`
+- `MathFieldController.getFocusState`
+
+### Members with a different type (2)
+
+- `BasicCalculatorController.areStatesDifferentEnoughForUndoRedo`
+- `PrivateMathtools.colorHelpers`
+
+### Actions added (2)
+
+- `Action: "set-item-place-image-behind-graph"`
+- `MathFieldAction: "set-externally-edited"`
+
 ## 1.13.63 (2026-11-27)
 
 Regenerated for Desmos v1.13-prerelease, commit `f60f9d5e53dd67c74d95be4923474b5e1638f9c7`.
