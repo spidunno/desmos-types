@@ -2,6 +2,48 @@
 
 Each version records the Desmos commit its internal types were generated from.
 
+## 1.13.64 (2026-12-08)
+
+Regenerated for Desmos v1.13-prerelease, commit `d684cfb721ba3caf7f6a7ae121581f64b658b1ea`.
+
+### Members added (16)
+
+- `ExpressionModel.placeImageBehindGraph`
+- `Grapher3D.contextLives`
+- `MathFieldController.finishBlur`
+- `MathFieldController.resetCursorForBlur`
+- `BasicCalculatorController.focusLocation`
+- `BasicCalculatorController.focusExpression`
+- `BasicCalculatorController.focusFirstExpression`
+- `BasicCalculatorController.getColorMode`
+- `BasicCalculatorController.getConfiguredThemeColors`
+- `BasicCalculatorController.getEditExpression`
+- `BasicCalculatorController.getEditExpressionId`
+- `BasicCalculatorController.getKeypadBlocks`
+- `BasicCalculatorController.getThemeColors`
+- `BasicCalculatorController.restoreState`
+- `BasicCalculatorController.setFocusLocation`
+- `CheckboxProps.ariaDescribedBy`
+
+### Members removed (4)
+
+- `GrapherSettings.getConfiguredThemeColors`
+- `GrapherSettings.isKeptLightByThemeColors`
+- `MathFieldController.focusState`
+- `MathFieldController.getFocusState`
+
+### Members with a different type (4)
+
+- `BasicCalculatorController.areStatesDifferentEnoughForUndoRedo`
+- `PrivateFragile.mathquillFocusHelper`
+- `PrivateMathtools.colorHelpers`
+- `ExpressionViewMembers.getMathFieldFocusHelper`
+
+### Actions added (2)
+
+- `Action: "set-item-place-image-behind-graph"`
+- `MathFieldAction: "set-externally-edited"`
+
 ## 1.13.63 (2026-11-27)
 
 Regenerated for Desmos v1.13-prerelease, commit `f60f9d5e53dd67c74d95be4923474b5e1638f9c7`.
