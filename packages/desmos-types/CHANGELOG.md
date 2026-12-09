@@ -2,6 +2,58 @@
 
 Each version records the Desmos commit its internal types were generated from.
 
+## 1.13.64 (2026-12-09)
+
+Regenerated for Desmos v1.13-prerelease, commit `193815e6a63803100474718e5d1ad4d5d9de1ec5`.
+
+### Members added (22)
+
+- `Controller.getDarkModeControl`
+- `Controller.measuresAnglesInDegrees`
+- `ExpressionModel.placeImageBehindGraph`
+- `GrapherSettings.measureAnglesInDegrees`
+- `Grapher3D.contextLives`
+- `MathFieldController.finishBlur`
+- `MathFieldController.resetCursorForBlur`
+- `BasicCalculatorController.focusLocation`
+- `BasicCalculatorController.focusExpression`
+- `BasicCalculatorController.focusFirstExpression`
+- `BasicCalculatorController.getColorMode`
+- `BasicCalculatorController.getConfiguredThemeColors`
+- `BasicCalculatorController.getDarkModeControl`
+- `BasicCalculatorController.getEditExpression`
+- `BasicCalculatorController.getEditExpressionId`
+- `BasicCalculatorController.getKeypadBlocks`
+- `BasicCalculatorController.getThemeColors`
+- `BasicCalculatorController.restoreState`
+- `BasicCalculatorController.setFocusLocation`
+- `ControllerImageStore.shouldFetchMimeType`
+- `ControllerImageStore.getSvgUrl`
+- `CheckboxProps.ariaDescribedBy`
+
+### Members removed (4)
+
+- `GrapherSettings.getConfiguredThemeColors`
+- `GrapherSettings.isKeptLightByThemeColors`
+- `MathFieldController.focusState`
+- `MathFieldController.getFocusState`
+
+### Members with a different type (7)
+
+- `Evaluator.readEvaluatorConfig`
+- `BasicCalculatorController.areStatesDifferentEnoughForUndoRedo`
+- `ControllerImageStore.load`
+- `PrivateFragile.mathquillFocusHelper`
+- `PrivateMathtools.Label`
+- `PrivateMathtools.colorHelpers`
+- `ExpressionViewMembers.getMathFieldFocusHelper`
+
+### Actions added (3)
+
+- `Action: "set-color-mode"`
+- `Action: "set-item-place-image-behind-graph"`
+- `MathFieldAction: "set-externally-edited"`
+
 ## 1.13.63 (2026-11-27)
 
 Regenerated for Desmos v1.13-prerelease, commit `f60f9d5e53dd67c74d95be4923474b5e1638f9c7`.
