@@ -2,6 +2,55 @@
 
 Each version records the Desmos commit its internal types were generated from.
 
+## 1.13.64 (2026-12-09)
+
+Regenerated for Desmos v1.13-prerelease, commit `58e02e6ef2dd8b30456cc385ca66d74a19c87687`.
+
+### Members added (20)
+
+- `Controller.getDarkModeControl`
+- `Controller.measuresAnglesInDegrees`
+- `ExpressionModel.placeImageBehindGraph`
+- `GrapherSettings.measureAnglesInDegrees`
+- `Grapher3D.contextLives`
+- `MathFieldController.finishBlur`
+- `MathFieldController.resetCursorForBlur`
+- `BasicCalculatorController.focusLocation`
+- `BasicCalculatorController.focusExpression`
+- `BasicCalculatorController.focusFirstExpression`
+- `BasicCalculatorController.getColorMode`
+- `BasicCalculatorController.getConfiguredThemeColors`
+- `BasicCalculatorController.getDarkModeControl`
+- `BasicCalculatorController.getEditExpression`
+- `BasicCalculatorController.getEditExpressionId`
+- `BasicCalculatorController.getKeypadBlocks`
+- `BasicCalculatorController.getThemeColors`
+- `BasicCalculatorController.restoreState`
+- `BasicCalculatorController.setFocusLocation`
+- `CheckboxProps.ariaDescribedBy`
+
+### Members removed (4)
+
+- `GrapherSettings.getConfiguredThemeColors`
+- `GrapherSettings.isKeptLightByThemeColors`
+- `MathFieldController.focusState`
+- `MathFieldController.getFocusState`
+
+### Members with a different type (6)
+
+- `Evaluator.readEvaluatorConfig`
+- `BasicCalculatorController.areStatesDifferentEnoughForUndoRedo`
+- `PrivateFragile.mathquillFocusHelper`
+- `PrivateMathtools.Label`
+- `PrivateMathtools.colorHelpers`
+- `ExpressionViewMembers.getMathFieldFocusHelper`
+
+### Actions added (3)
+
+- `Action: "set-color-mode"`
+- `Action: "set-item-place-image-behind-graph"`
+- `MathFieldAction: "set-externally-edited"`
+
 ## 1.13.63 (2026-11-27)
 
 Regenerated for Desmos v1.13-prerelease, commit `f60f9d5e53dd67c74d95be4923474b5e1638f9c7`.
