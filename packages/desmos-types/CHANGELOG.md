@@ -2,6 +2,138 @@
 
 Each version records the Desmos commit its internal types were generated from.
 
+## 1.13.64 (2026-12-10)
+
+Regenerated for Desmos v1.13-prerelease, commit `57c4a4a7ec11267a71934e57883445fcb55c1101`.
+
+### Members added (46)
+
+- `Controller.getDarkModeControl`
+- `Controller.measuresAnglesInDegrees`
+- `ExpressionModel.placeImageBehindGraph`
+- `GrapherSettings.measureAnglesInDegrees`
+- `Grapher3D.contextLives`
+- `MathFieldController.finishBlur`
+- `MathFieldController.resetCursorForBlur`
+- `BasicCalculatorController.focusLocation`
+- `BasicCalculatorController.keypadAttentionManager`
+- `BasicCalculatorController.canToggleKeypadFocus`
+- `BasicCalculatorController.focusExpression`
+- `BasicCalculatorController.focusFirstExpression`
+- `BasicCalculatorController.getColorMode`
+- `BasicCalculatorController.getConfiguredThemeColors`
+- `BasicCalculatorController.getDarkModeControl`
+- `BasicCalculatorController.getEditExpression`
+- `BasicCalculatorController.getEditExpressionId`
+- `BasicCalculatorController.getEditFocusLocation`
+- `BasicCalculatorController.getEditMathquill`
+- `BasicCalculatorController.getFocusableKeypadKeys`
+- `BasicCalculatorController.getFocusedKeypadKey`
+- `BasicCalculatorController.getKeyFocusHelper`
+- `BasicCalculatorController.getKeypadBlocks`
+- `BasicCalculatorController.getKeypadEntryKey`
+- `BasicCalculatorController.getLastExpressionLocation`
+- `BasicCalculatorController.getSelectedKeypadModeTab`
+- `BasicCalculatorController.getThemeColors`
+- `BasicCalculatorController.hasKeypadModeTabs`
+- `BasicCalculatorController.isFocusInKeypad`
+- `BasicCalculatorController.isKeypadElement`
+- `BasicCalculatorController.isKeypadKeyFocusable`
+- `BasicCalculatorController.isUnderKeypadAttention`
+- `BasicCalculatorController.moveKeypadFocusPastEdge`
+- `BasicCalculatorController.restoreState`
+- `BasicCalculatorController.setFocusLocation`
+- `ControllerImageStore.onImageDataFailed`
+- `ControllerImageStore.shouldFetchMimeType`
+- `ControllerImageStore.getImageLoadState`
+- `ControllerImageStore.getSvgUrl`
+- `ControllerWizardModel.getEngineErrorForSampleProp`
+- …and 6 more
+
+### Members removed (5)
+
+- `GrapherSettings.getConfiguredThemeColors`
+- `GrapherSettings.isKeptLightByThemeColors`
+- `MathFieldController.focusState`
+- `MathFieldController.getFocusState`
+- `BasicCalculatorController.getFocusedMathquill`
+
+### Members with a different type (10)
+
+- `Evaluator.readEvaluatorConfig`
+- `BasicCalculatorController.areStatesDifferentEnoughForUndoRedo`
+- `ControllerImageStore.load`
+- `ControllerWizardModel.getEvaluationInfoForDistributionProp`
+- `PrivateFragile.mathquillFocusHelper`
+- `PrivateMathtools.Label`
+- `PrivateMathtools.colorHelpers`
+- `PrivateFragileKeys.basicCalculatorHotkeys`
+- `TooltipProps.excludeFromTabOrder`
+- `ExpressionViewMembers.getMathFieldFocusHelper`
+
+### Actions added (16)
+
+- `Action: "clear"`
+- `Action: "clear-history"`
+- `Action: "close-settings-menu"`
+- `Action: "degrees"`
+- `Action: "focus-last-expression"`
+- `Action: "handle-braille-keyboard-event"`
+- `Action: "open-settings-menu"`
+- `Action: "return-focus-from-keypad"`
+- `Action: "set-color-mode"`
+- `Action: "set-item-place-image-behind-graph"`
+- `Action: "set-state-from-api"`
+- `Action: "toggle-keypad-focus"`
+- `Action: "update-latex"`
+- `Action: "update-options"`
+- `MathFieldAction: "set-externally-edited"`
+- `BasicCalculatorAction: "sync-keypad-focus"`
+
+### Actions removed (41)
+
+- `BasicCalculatorAction: "ABC"`
+- `BasicCalculatorAction: "audio-trace-command"`
+- `BasicCalculatorAction: "blur-focus-location"`
+- `BasicCalculatorAction: "clear"`
+- `BasicCalculatorAction: "clear-history"`
+- `BasicCalculatorAction: "close-settings-menu"`
+- `BasicCalculatorAction: "degrees"`
+- `BasicCalculatorAction: "disable-settings-menu"`
+- `BasicCalculatorAction: "enable-settings-menu"`
+- `BasicCalculatorAction: "focus-first-expression"`
+- `BasicCalculatorAction: "focus-last-expression"`
+- `BasicCalculatorAction: "functions"`
+- `BasicCalculatorAction: "handle-braille-keyboard-event"`
+- `BasicCalculatorAction: "keypad/123"`
+- `BasicCalculatorAction: "keypad/abc"`
+- `BasicCalculatorAction: "keypad/audio"`
+- `BasicCalculatorAction: "keypad/custom-command"`
+- `BasicCalculatorAction: "keypad/functions"`
+- `BasicCalculatorAction: "keypad/press-key"`
+- `BasicCalculatorAction: "keypad/set-minimized"`
+- `BasicCalculatorAction: "keypad/shift"`
+- `BasicCalculatorAction: "keypad/type-text"`
+- `BasicCalculatorAction: "main"`
+- `BasicCalculatorAction: "open-settings-menu"`
+- `BasicCalculatorAction: "redo"`
+- `BasicCalculatorAction: "set-blank"`
+- `BasicCalculatorAction: "set-braille-mode"`
+- `BasicCalculatorAction: "set-evaluation-copy-callback"`
+- `BasicCalculatorAction: "set-replace-round-with-reciprocal"`
+- `BasicCalculatorAction: "set-show-evaluation-copy-buttons"`
+- `BasicCalculatorAction: "set-six-key-input"`
+- `BasicCalculatorAction: "set-state-from-api"`
+- `BasicCalculatorAction: "toggle-complex-allowed"`
+- `BasicCalculatorAction: "toggle-complex-mode"`
+- `BasicCalculatorAction: "toggle-fraction-evaluation"`
+- `BasicCalculatorAction: "ui/container-resized"`
+- `BasicCalculatorAction: "undo"`
+- `BasicCalculatorAction: "update-degree-mode"`
+- `BasicCalculatorAction: "update-language"`
+- `BasicCalculatorAction: "update-latex"`
+- …and 1 more
+
 ## 1.13.63 (2026-11-27)
 
 Regenerated for Desmos v1.13-prerelease, commit `f60f9d5e53dd67c74d95be4923474b5e1638f9c7`.
