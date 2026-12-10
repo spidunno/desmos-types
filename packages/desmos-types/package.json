@@ -1,6 +1,6 @@
 {
   "name": "@spidunno/desmos-types",
-  "version": "1.13.63",
+  "version": "1.13.64",
   "description": "TypeScript type definitions for the Desmos API v1.13",
   "types": "index.d.ts",
   "publishConfig": {
@@ -54,6 +54,6 @@
   },
   "desmos": {
     "version": "v1.13-prerelease",
-    "commit": "f60f9d5e53dd67c74d95be4923474b5e1638f9c7"
+    "commit": "57c4a4a7ec11267a71934e57883445fcb55c1101"
   }
 }
